@@ -1,0 +1,43 @@
+# Unity — кеші/збірки
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+
+# IDE
+.vs/
+.idea/
+.vscode/       
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Автогенеровані проектні файли
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.tmp
+*.svd
+*.booproj
+
+# Crash/diagnostics
+sysinfo.txt
+
+# Пакети/білди
+*.apk
+*.aab
+*.unitypackage
+.gradle/
